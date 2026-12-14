@@ -38,58 +38,8 @@ q4 = (
     .sortByKey()
     .collect()
 )
-
-""" 
-Q1 - Pages distinctes : 1208051
-Q2 - Vues totales : 17403080
-Q3 - Top 10 des articles :
-   1. Florence_Arthaud : 371289
-   2. Olivier_de_Kersauson : 57441
-   3. Vianney : 40305
-   4. Flo_(film) : 37461
-   5. Gabby_Williams : 33661
-   6. Route_du_Rhum : 33596
-   7. Laurent_Bourgnon : 32463
-   8. Rebecca_(film,_1940) : 31640
-   9. Christine_Lagarde : 25547
-  10. Stéphane_Caillard : 24647
-Q4 - Vues par nombre de mots du titre :
-  1 mot(s) : 2601470
-  2 mot(s) : 9365850
-  3 mot(s) : 2649563
-  4 mot(s) : 1270839
-  5 mot(s) : 770307
-  6 mot(s) : 336671
-  7 mot(s) : 194321
-  8 mot(s) : 86121
-  9 mot(s) : 73708
-  10 mot(s) : 24422
-  11 mot(s) : 16481
-  12 mot(s) : 5888
-  13 mot(s) : 3612
-  14 mot(s) : 1817
-  15 mot(s) : 834
-  16 mot(s) : 450
-  17 mot(s) : 354
-  18 mot(s) : 99
-  19 mot(s) : 63
-  20 mot(s) : 34
-  21 mot(s) : 26
-  22 mot(s) : 20
-  23 mot(s) : 20
-  24 mot(s) : 5
-  25 mot(s) : 4
-  26 mot(s) : 68
-  27 mot(s) : 19
-  29 mot(s) : 6
-  30 mot(s) : 2
-  31 mot(s) : 1
-  32 mot(s) : 2
-  33 mot(s) : 2
-  36 mot(s) : 1 
-  """
   
-print(f"===== Wikipédia FR, jour {jour} =====")
+print(f" Wikipédia, jour {jour} ")
 
 print(f"Q1 - Pages distinctes : {q1}")
 
